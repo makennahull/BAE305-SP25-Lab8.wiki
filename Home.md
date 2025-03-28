@@ -36,7 +36,7 @@
 4. Click on the connectivity section and add a serial component. Click on the Sensors section and add a clock component. The app should look like Figure 1. 
 
 <p align="center">
-<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab8/blob/main/Screenshot 2025-03-12 212229.png">
+<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab8/blob/main/Lab 8 Part 2 App Design.png">
 </p>
 <p align="center">
   <em>Figure 1. Part 2 App Design</em>
@@ -45,44 +45,45 @@
 4. Switch to the Blocks environment and add the blocks shown in Figure 2. Change variable names to match your own.
 
 <p align="center">
-<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab8/blob/main/Screenshot 2025-03-12 212229.png">
+<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab8/blob/main/Lab 8 Part 2 Block code.png">
 </p>
 <p align="center">
-  <em>Figure 2. Part 2 - Block Code (taken from Lab 8 Manual)</em>
+  <em>Figure 2. Part 2 Block Code (taken from Lab 8 Manual)</em>
 </p>
 
 5. Add your own blocks to code the speed and direction drop down menus to interact with the speed and direction of the robot motors. See Results section Figure xxxx for our code to accomplish this.
 
 ## Part 3 - Wireless Remote
-1. Wire the HC-05 module according to Figure 3 and Figure 4. 
+1. Wire the HC-05 module according to Figure 3. Our circuit is shown in Results Figure xxx.
 
 <p align="center">
-<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab8/blob/main/Screenshot 2025-03-12 212229.png">
+<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab8/blob/main/Lab 8 bluetooth schematic.png">
 </p>
 <p align="center">
   <em>Figure 3. Schematic for HC-05 (taken from Lab 8 Manual)</em>
 </p>
-<p align="center">
-<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab8/blob/main/Screenshot 2025-03-12 212229.png">
-</p>
-<p align="center">
-  <em>Figure 4. Circuit including HC-05 module </em>
-</p>
+
 
 3. In the App Inventor, go to Designer environment. From connectivity, add Bluetooth Client. From User Interface add ListPicker and a Label to show the status of the Bluetooth connection.
 
 4. Download "GetApiLevel" from King Jarro's GitHub account. Open Extension, click import extension, and import the file. Add the object GetApiLevel. From Storage add TinyDB. Your app should look like Figure 5.
 
 <p align="center">
-<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab8/blob/main/Screenshot 2025-03-12 212229.png">
+<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab8/blob/main/Part 3 App Design.png">
 </p>
 <p align="center">
   <em>Figure 5. Part 3 App Design </em>
 </p>
 
 5. Switch to the Blocks environment and add the blocks shown in Figure 6. Change variable names to match your own.
+<p align="center">
+<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab8/blob/main/lab 8 part 3 provided code.png">
+</p>
+<p align="center">
+  <em>Figure 6. Part 3 Block Code (taken from Lab 8 Manual) </em>
+</p>
 
-6. For your speed and direction blocks, add an if then statement so they run when the BluetoothClient is connected. See Results Figure xxxx for our code to accomplish this.
+6. For your speed and direction blocks, add an if then statement so they run when the BluetoothClient is connected. See Results Figure 9 for our code to accomplish this.
 
 
 # Test Equipment
@@ -106,9 +107,39 @@
 
 
 # Test Results
+## Part 1
+<p align="center">
+<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab8/blob/main/Lab 8 robot 1.jpg">
+</p>
+<p align="center">
+  <em>Figure 6. Robot build </em>
+</p>
+
+## Part 2
+<p align="center">
+<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab8/blob/main/Lab 8 Part 2 own code.png">
+</p>
+<p align="center">
+  <em>Figure 7. Block code for Speed and Direction control </em>
+</p>
+
+## Part 3
 pics of circuits/robot
 pic of 2 modified codes
 
+<p align="center">
+<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab8/blob/main/Screenshot 2025-03-12 212229.png">
+</p>
+<p align="center">
+  <em>Figure 8. Circuit including HC-05 module </em>
+</p>
+
+<p align="center">
+<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab8/blob/main/lab 8 part 3 own code.png">
+</p>
+<p align="center">
+  <em>Figure 9. Block code for Bluetooth control of speed and direction </em>
+</p>
 
 # Discussion
 
