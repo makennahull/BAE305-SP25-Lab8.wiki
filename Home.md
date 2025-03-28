@@ -1,5 +1,5 @@
-# Laboratory Report for Lab 6 of BAE305 Spring 2025
-# Lab 6- Moving with Purpose: Sensing and Mobility for Basic Robot Applications
+# Laboratory Report for Lab 8 of BAE305 Spring 2025
+# Lab 8 - There’s an App for That: App Development
 * By: Makenna Hull and Leah Moylan
 * Date Submitted: March 12, 2025
 
