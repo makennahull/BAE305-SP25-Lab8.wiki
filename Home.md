@@ -1,12 +1,22 @@
 # Laboratory Report for Lab 8 of BAE305 Spring 2025
 # Lab 8 - There’s an App for That: App Development
 * By: Makenna Hull and Leah Moylan
-* Date Submitted: March 12, 2025
+* Date Submitted: March xxxx, 2025
 
 # Summary
-The goal of this lab was to become familiar with the ultrasonic sensor. Using an H-bridge system, we were able to operate motors. We also became familiar with the motor driver and how it is used in circuits involving motors. A larger portion of this lab revolved around the code built to operate the motors. This code was written in C++. Our code for the ultrasonic sensor with the goal of distance measuring worked, and our algorithm for the motor driver that controlled motor movement worked. When trying to combine the two codes, we were not able to get both systems to run at the same time. 
+
 
 # Materials
+- Computer running Arduino IDE and Chrome Browser
+- •	A smartphone running an Android OS with the MIT AI2 Companion app installed.
+•	SparkFun Inventor’s kit
+o	RedBoard
+o	Ultrasonic sensor
+o	Two motors
+o	Motor Driver
+o	Battery pack
+•	A cable/adaptor to connect the smartphone to the RedBoard.
+•	An HC-05 Bluetooth UART Module
 
 
 
