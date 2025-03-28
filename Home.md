@@ -8,12 +8,12 @@
 
 # Materials
 - Computer running Arduino IDE and Chrome Browser
-*- SparkFun Inventor’s kit
-*-	RedBoard
-*-	Ultrasonic sensor
-*-	Two motors
-*-	Motor Driver
-*-	Battery pack
+    - SparkFun Inventor’s kit
+    -	RedBoard
+    -	Ultrasonic sensor
+    -	Two motors
+    -	Motor Driver
+    -	Battery pack
 -	An HC-05 Bluetooth UART Module
 
 
