@@ -51,10 +51,10 @@
   <em>Figure 2. Part 2 Block Code (taken from Lab 8 Manual)</em>
 </p>
 
-5. Add your own blocks to code the speed and direction drop down menus to interact with the speed and direction of the robot motors. See Results section Figure xxxx for our code to accomplish this.
+5. Add your own blocks to code the speed and direction drop down menus to interact with the speed and direction of the robot motors. See Results section Figure 7 for our code to accomplish this.
 
 ## Part 3 - Wireless Remote
-1. Wire the HC-05 module according to Figure 3. Our circuit is shown in Results Figure xxx.
+1. Wire the HC-05 module according to Figure 3. Our circuit is shown in Results Figure 8.
 
 <p align="center">
 <img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab8/blob/main/Lab 8 bluetooth schematic.png">
@@ -135,11 +135,12 @@ pic of 2 modified codes
 </p>
 
 <p align="center">
-<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab8/blob/main/lab 8 part 3 own code.png">
+<img width=80% src="https://github.com/makennahull/BAE305-SP25-Lab8/blob/main/lab 8 part 3 own code.png">
 </p>
 <p align="center">
   <em>Figure 9. Block code for Bluetooth control of speed and direction </em>
 </p>
+ We added an if then statement so the speed and direction drop down menus work when the app is connected to Bluetooth and speed and direction signals are sent to the robot via Bluetooth.
 
 # Discussion
 
