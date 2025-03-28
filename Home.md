@@ -8,15 +8,13 @@
 
 # Materials
 - Computer running Arduino IDE and Chrome Browser
-- •	A smartphone running an Android OS with the MIT AI2 Companion app installed.
-•	SparkFun Inventor’s kit
-o	RedBoard
-o	Ultrasonic sensor
-o	Two motors
-o	Motor Driver
-o	Battery pack
-•	A cable/adaptor to connect the smartphone to the RedBoard.
-•	An HC-05 Bluetooth UART Module
+*- SparkFun Inventor’s kit
+*-	RedBoard
+*-	Ultrasonic sensor
+*-	Two motors
+*-	Motor Driver
+*-	Battery pack
+-	An HC-05 Bluetooth UART Module
 
 
 
@@ -24,6 +22,9 @@ o	Battery pack
 
 
 # Test Equipment
+- A smartphone running an Android OS with the MIT AI2 Companion app installed.
+- A cable/adaptor to connect the smartphone to the RedBoard.
+
 
 
 # Test Procedures
