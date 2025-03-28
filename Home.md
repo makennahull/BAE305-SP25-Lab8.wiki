@@ -124,9 +124,6 @@
 </p>
 
 ## Part 3
-pics of circuits/robot
-pic of 2 modified codes
-
 <p align="center">
 <img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab8/blob/main/lab 8 part 3 robot part 3.jpg">
 </p>
