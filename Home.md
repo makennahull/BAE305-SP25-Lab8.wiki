@@ -109,7 +109,7 @@
 # Test Results
 ## Part 1
 <p align="center">
-<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab8/blob/main/Lab 8 robot 1.jpg">
+<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab8/blob/main/lab 8 part 3 robot part 1.jpg">
 </p>
 <p align="center">
   <em>Figure 6. Robot build </em>
@@ -128,7 +128,7 @@ pics of circuits/robot
 pic of 2 modified codes
 
 <p align="center">
-<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab8/blob/main/Screenshot 2025-03-12 212229.png">
+<img width=50% src="https://github.com/makennahull/BAE305-SP25-Lab8/blob/main/lab 8 part 3 robot part 3.jpg">
 </p>
 <p align="center">
   <em>Figure 8. Circuit including HC-05 module </em>
