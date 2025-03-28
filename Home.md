@@ -90,7 +90,6 @@
 - A cable/adaptor to connect the smartphone to the RedBoard.
 
 
-
 # Test Procedures
 ## Part 1
 1. Use the code in cjarro-uky/BAE305-Lab-Template/RobotSerialRC_BLU_Complete.ino and Arduino IDE serial communications to test that the robot moves left, right, forward, and backward.
@@ -99,14 +98,20 @@
 1. Build your app by clicking Build>Android App.
 2. Connect your phone to the robot using the Arduino cable and a USB-C to USB-A adapter.
 3. Scan the QR code and test the features of the app.
+4. MOST IMPORTANT STEP: Yell "Oh Yeah!" when it works and you're the first group in class that it works for because you are better than everyone else.
 
 ## Part 3
-1. 
+1. Follow Part 2 steps 1-3 to test your app again.
+2. Show your beautiful app to Czar Jarro and bask in his approval.
+
 
 # Test Results
+pics of circuits/robot
+pic of 2 modified codes
 
 
 # Discussion
+
 
 
 # Conclusion
