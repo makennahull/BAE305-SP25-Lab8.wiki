@@ -4,7 +4,7 @@
 * Date Submitted: April 2nd, 2025
 
 # Summary
-For this lab, the goal was to create an app for our previous code. This app allows a mobile device to run the car via Bluetooth and serial communication. The app acts as a remote control for the car. App Inventor is an application used for basic app development and is what we used in this lab. 
+For this lab, the goal was to create an app for our previous robot code. This app allows a mobile device to run the car via Bluetooth and serial communication. The app acts as a remote control for the car. App Inventor is an application used for basic app development and is what we used in this lab. 
 
 # Materials
 - Computer running Arduino IDE and Chrome Browser
