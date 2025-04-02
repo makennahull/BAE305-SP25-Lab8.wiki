@@ -1,10 +1,10 @@
 # Laboratory Report for Lab 8 of BAE305 Spring 2025
 # Lab 8 - There’s an App for That: App Development
 * By: Makenna Hull and Leah Moylan
-* Date Submitted: March xxxx, 2025
+* Date Submitted: April 2nd, 2025
 
 # Summary
-
+For this lab, 
 
 # Materials
 - Computer running Arduino IDE and Chrome Browser
@@ -144,5 +144,7 @@
 
 
 # Conclusion
+
+In conclusion, we created an app in this lab to use the code built in lab 6. 
 
 
