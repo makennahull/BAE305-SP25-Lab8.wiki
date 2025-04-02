@@ -8,16 +8,16 @@ For this lab, the goal was to create an app for our previous code. This app allo
 
 # Materials
 - Computer running Arduino IDE and Chrome Browser
-    - SparkFun Inventor’s kit
-    -	RedBoard
-    -	Ultrasonic sensor
-    -	Two motors
-    -	Motor Driver
-    -	Battery pack
-    -   2 wheels
-    -   velcro
-    -   scissors
--An HC-05 Bluetooth UART Module
+- SparkFun Inventor’s kit
+- RedBoard
+- Ultrasonic sensor
+- Two motors
+- Motor Driver
+- Battery pack
+- 2 wheels
+- velcro
+- scissors
+- An HC-05 Bluetooth UART Module
 
 
 # Assembly Procedures
