@@ -4,7 +4,7 @@
 * Date Submitted: April 2nd, 2025
 
 # Summary
-For this lab, 
+For this lab, the goal was to create an app for our previous code. This app allows a mobile device to run the car via Bluetooth and serial communication. The app acts as a remote control for the car. App Inventor is an application used for basic app development and is what we used in this lab. 
 
 # Materials
 - Computer running Arduino IDE and Chrome Browser
@@ -17,7 +17,7 @@ For this lab,
     -   2 wheels
     -   velcro
     -   scissors
--	An HC-05 Bluetooth UART Module
+-An HC-05 Bluetooth UART Module
 
 
 # Assembly Procedures
@@ -141,10 +141,10 @@ For this lab,
 
 # Discussion
 
-
+When holding up the complete car up in the air, the tires will move at a minimum speed of around 25. Once the complete car is sitting on the ground, a minimum speed of approximately 100 is required to move the car. When testing, we had to make sure that the motors and wheels were attached with enough room to move to their full potential. 
 
 # Conclusion
 
-In conclusion, we created an app in this lab to use the code built in lab 6. 
+In conclusion, we created an app in this lab to use the code built in lab 6. To do this, we had to construct the complete robot and adjust our code to make sure it worked correctly. Then, we built an app to connect an Android cell phone to the robot via serial communication. Finally, we modified this app to connect the phone via Bluetooth serial communications. 
 
 
